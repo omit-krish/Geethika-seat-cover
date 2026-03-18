@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geethika Finance & Seat Covers</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo" style="cursor: pointer;"
+                onclick="document.getElementById('home').scrollIntoView({behavior: 'smooth'})">
+                <span class="text-primary">G</span>eethika <span
+                    style="font-weight: 300; opacity: 0.7; margin-left: 0.5rem;">Seat Covers</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#collection" class="nav-link">Collection</a>
+                <a href="#finance" class="nav-link">Finance</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Premium Quality Guaranteed</div>
+                <h1 class="hero-title">
+                    Elevate your ride. <br />
+                    <span class="text-gradient">Protect your comfort.</span>
+                </h1>
+                <p class="hero-desc">
+                    Geethika Finance & Seat Covers provides the most luxurious, durable, and custom-fit seat covers for
+                    all motorcycles. Easy financing available.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary"
+                        onclick="document.getElementById('collection').scrollIntoView({behavior: 'smooth'})">
+                        View Collection <i data-lucide="chevron-right"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-outline" style="display: inline-flex; align-items: center;">
+                        Visit Store
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section" style="background-color: var(--bg-dark);">
+        <div class="container">
+            <h2 class="section-title">Why choose <span class="text-gradient">Geethika?</span></h2>
+            <p class="section-subtitle">We don't just cover seats; we completely transform your riding experience with
+                unmatched quality materials.</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+                    <h3 class="feature-title">Ultimate Durability</h3>
+                    <p class="feature-desc">Weather-resistant, scratch-proof premium leather and synthetic blends
+                        designed to outlast your original seat.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="scissors"></i></div>
+                    <h3 class="feature-title">Custom Fit & Tailoring</h3>
+                    <p class="feature-desc">Precision stitched locally to perfectly hug the contours of any bike
+                        model—from sports bikes to classic cruisers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="zap"></i></div>
+                    <h3 class="feature-title">Quick Installation</h3>
+                    <p class="feature-desc">Drive in and ride out. Our expert team ensures a flawless, bubble-free
+                        installation in under 30 minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Collection Section -->
+    <section id="collection" class="section products">
+        <div class="container">
+            <h2 class="section-title">Our Premium <span class="text-primary">Collection</span></h2>
+            <p class="section-subtitle">Discover our highest rated seat covers, engineered for comfort and styled for
+                impact.</p>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="product1.png" alt="The Urban Sport" class="product-image" />
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Sport Bikes</span>
+                        <h3 class="product-title">The Urban Sport 'Crimson'</h3>
+                        <p class="product-desc">High-grip dark leather with custom diamond stitching and striking red
+                            contrast threading. Perfect for aggressive riding.</p>
+                        <div class="product-footer">
+                            <span class="product-price">Premium</span>
+                            <button class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.9rem; border-radius: 8px;">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="product2.png" alt="The Classic" class="product-image" />
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Cruisers / Classics</span>
+                        <h3 class="product-title">The Classic 'Heritage'</h3>
+                        <p class="product-desc">Vintage brown ribbed leather that develops a beautiful patina over time.
+                            Designed for modern classics and cruisers.</p>
+                        <div class="product-footer">
+                            <span class="product-price">Luxury</span>
+                            <button class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.9rem; border-radius: 8px;">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="product3.png" alt="The Aero" class="product-image" />
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">High-Performance</span>
+                        <h3 class="product-title">The Aero 'Carbon'</h3>
+                        <p class="product-desc">Futuristic carbon-fiber texture mixed with high-density foam lines.
+                            Maximum airflow and weather resistance.</p>
+                        <div class="product-footer">
+                            <span class="product-price">Elite</span>
+                            <button class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.9rem; border-radius: 8px;">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance Section -->
+    <section id="finance" class="section" style="background: var(--bg-dark);">
+        <div class="container">
+            <div
+                style="background: var(--bg-card); border: 1px solid var(--border); border-radius: 1.5rem; padding: 4rem 2rem; text-align: center;">
+                <h2 class="section-title" style="margin-bottom: 1rem;">Easy Finance <span
+                        class="text-gradient">Options</span></h2>
+                <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem; font-size: 1.1rem;">
+                    Don't let budget hold back your bike's upgrade. Geethika Finance offers instant approvals with
+                    absolute zero hidden charges.
+                </p>
+
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i data-lucide="check-circle-2" color="var(--primary)"></i> <span>0% Downpayment
+                            Available</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i data-lucide="check-circle-2" color="var(--primary)"></i> <span>Instant Store Approval</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i data-lucide="check-circle-2" color="var(--primary)"></i> <span>Flexible EMI Tenure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container" style="position: relative; z-index: 10;">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to upgrade your ride?</h2>
+                <p class="hero-desc" style="margin: 0 auto 2.5rem;">
+                    Visit our store today and feel the difference. Our experts are ready to recommend the perfect fit.
+                </p>
+                <a href="#contact" class="btn btn-primary" style="padding: 1.2rem 3rem; font-size: 1.25rem;">
+                    Get Directions <i data-lucide="navigation"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="text-primary">G</span>eethika <span
+                            style="font-weight: 300; opacity: 0.7; margin-left: 0.5rem; font-size: 1.2rem;">Finance</span>
+                    </div>
+                    <p class="footer-desc">
+                        The ultimate destination for premium motorcycle seat covers and hassle-free vehicle financing.
+                        Quality you can trust, comfort you can feel.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i data-lucide="map-pin" class="contact-icon"></i>
+                            <div>
+                                Sri kalahastri bus stand,
+                                opposite temple<br />
+                                Tirupathi District,<br />
+                                City Center, 517644
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone" class="contact-icon"></i>
+                            <div>+917989194500</div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="clock" class="contact-icon"></i>
+                            <div>Mon - Sat: 9:00 AM - 8:00 PM<br />Sunday: Closed</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#finance">Finance Options</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; <span id="year"></span> Geethika Finance and Seat Covers. All rights reserved. Built with
+                passion.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lucide Icons & Interactivity script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Init icons
+        lucide.createIcons();
+
+        // Dynamic year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>
